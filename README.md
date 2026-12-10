@@ -1,1 +1,1 @@
-# jsvs-journey
+# java-journey
